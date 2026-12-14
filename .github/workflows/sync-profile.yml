@@ -2,8 +2,8 @@ name: Sync Profile from vwcwong/vwcwong
 
 on:
   schedule:
-    # Run every hour
-    - cron: '0 * * * *'
+    # Run hourly, off the top of the hour
+    - cron: '17 * * * *'
   workflow_dispatch: # Allows manual triggering
 
 jobs:
