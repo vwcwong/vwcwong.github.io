@@ -32,6 +32,42 @@
     }
 }
 
+// Embedded resume
+.resume {
+    display: block;
+    width: 100%;
+    aspect-ratio: 612 / 792; // US Letter, matching the PDF
+}
+
+.resume-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+
+    h1 {
+        margin-bottom: 0;
+    }
+}
+
+.resume-link {
+    padding: 0.4rem 0.9rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 0.875rem;
+    font-weight: 600;
+
+    &,
+    &:visited {
+        color: var(--link-color);
+    }
+
+    &:hover {
+        border-color: var(--link-color);
+        text-decoration: none;
+    }
+}
+
 // Blockquotes
 blockquote {
     color: var(--blockquote-color);
