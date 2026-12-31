@@ -14,7 +14,7 @@ I'm a software engineer based in Sydney, currently at [VivCourt Trading](https:/
 - Software Engineer at [Atlassian](https://www.atlassian.com/) (January 2023 - July 2026).
 - Software Engineer Intern at [IMC Trading](https://www.imc.com/ap/) (December 2021 - February 2022).
 
-My detailed work and education history can be found on my [resume](https://vwong.dev/attachments/resume.pdf).
+My detailed work and education history can be found on my [resume](https://vwong.dev/resume).
 
 ## Projects
 
