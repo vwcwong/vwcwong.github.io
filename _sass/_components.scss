@@ -34,9 +34,21 @@
 
 // Embedded resume
 .resume {
-    display: block;
-    width: 100%;
     aspect-ratio: 612 / 792; // US Letter, matching the PDF
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+
+    // Oversized so the PDF viewer's dark frame is cropped
+    object {
+        display: block;
+        width: calc(100% + 12px);
+        aspect-ratio: inherit;
+        margin: -4px -6px;
+    }
+
+    p {
+        padding: 1rem;
+    }
 }
 
 .resume-header {
